@@ -1,0 +1,1200 @@
+TURING MAKİNESİ SİMÜLASYON RAPORU
+=================================
+
+--- Adım 1 ---
+Mevcut Durum : q_start
+Okunan Sembol: 1
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : [1]1*10=000000_
+
+--- Adım 2 ---
+Mevcut Durum : q_start
+Okunan Sembol: 1
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1[1]*10=000000_
+
+--- Adım 3 ---
+Mevcut Durum : q_start
+Okunan Sembol: *
+Yazılan Sembol:*
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11[*]10=000000_
+
+--- Adım 4 ---
+Mevcut Durum : q_start
+Okunan Sembol: 1
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11*[1]0=000000_
+
+--- Adım 5 ---
+Mevcut Durum : q_start
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11*1[0]=000000_
+
+--- Adım 6 ---
+Mevcut Durum : q_start
+Okunan Sembol: =
+Yazılan Sembol:=
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11*10[=]000000_
+
+--- Adım 7 ---
+Mevcut Durum : q_find_mul_bit
+Okunan Sembol: 0
+Yazılan Sembol:x
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11*1[0]=000000_
+
+--- Adım 8 ---
+Mevcut Durum : q_find_star_for_shift
+Okunan Sembol: 1
+Yazılan Sembol:1
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11*[1]x=000000_
+
+--- Adım 9 ---
+Mevcut Durum : q_find_star_for_shift
+Okunan Sembol: *
+Yazılan Sembol:*
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11[*]1x=000000_
+
+--- Adım 10 ---
+Mevcut Durum : q_shift_align
+Okunan Sembol: 1
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1[1]*1x=000000_
+
+--- Adım 11 ---
+Mevcut Durum : q_shift_init
+Okunan Sembol: *
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11[*]1x=000000_
+
+--- Adım 12 ---
+Mevcut Durum : q_shift_carry_*
+Okunan Sembol: 1
+Yazılan Sembol:*
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 110[1]x=000000_
+
+--- Adım 13 ---
+Mevcut Durum : q_shift_carry_1
+Okunan Sembol: x
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 110*[x]=000000_
+
+--- Adım 14 ---
+Mevcut Durum : q_shift_carry_x
+Okunan Sembol: =
+Yazılan Sembol:x
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 110*1[=]000000_
+
+--- Adım 15 ---
+Mevcut Durum : q_shift_carry_=
+Okunan Sembol: 0
+Yazılan Sembol:=
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 110*1x[0]00000_
+
+--- Adım 16 ---
+Mevcut Durum : q_shift_carry_0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 110*1x=[0]0000_
+
+--- Adım 17 ---
+Mevcut Durum : q_shift_carry_0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 110*1x=0[0]000_
+
+--- Adım 18 ---
+Mevcut Durum : q_shift_carry_0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 110*1x=00[0]00_
+
+--- Adım 19 ---
+Mevcut Durum : q_shift_carry_0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 110*1x=000[0]0_
+
+--- Adım 20 ---
+Mevcut Durum : q_shift_carry_0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 110*1x=0000[0]_
+
+--- Adım 21 ---
+Mevcut Durum : q_shift_carry_0
+Okunan Sembol: _
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 110*1x=00000[_]
+
+--- Adım 22 ---
+Mevcut Durum : q_shift_return
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 110*1x=0000[0]0
+
+--- Adım 23 ---
+Mevcut Durum : q_shift_return
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 110*1x=000[0]00
+
+--- Adım 24 ---
+Mevcut Durum : q_shift_return
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 110*1x=00[0]000
+
+--- Adım 25 ---
+Mevcut Durum : q_shift_return
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 110*1x=0[0]0000
+
+--- Adım 26 ---
+Mevcut Durum : q_shift_return
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 110*1x=[0]00000
+
+--- Adım 27 ---
+Mevcut Durum : q_shift_return
+Okunan Sembol: =
+Yazılan Sembol:=
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 110*1x[=]000000
+
+--- Adım 28 ---
+Mevcut Durum : q_find_mul_bit
+Okunan Sembol: x
+Yazılan Sembol:x
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 110*1[x]=000000
+
+--- Adım 29 ---
+Mevcut Durum : q_find_mul_bit
+Okunan Sembol: 1
+Yazılan Sembol:y
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 110*[1]x=000000
+
+--- Adım 30 ---
+Mevcut Durum : q_find_star_for_add
+Okunan Sembol: *
+Yazılan Sembol:*
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 110[*]yx=000000
+
+--- Adım 31 ---
+Mevcut Durum : q_add_find_M_C0
+Okunan Sembol: 0
+Yazılan Sembol:c
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11[0]*yx=000000
+
+--- Adım 32 ---
+Mevcut Durum : q_add_0_C0_find_R
+Okunan Sembol: *
+Yazılan Sembol:*
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11c[*]yx=000000
+
+--- Adım 33 ---
+Mevcut Durum : q_add_0_C0_find_R
+Okunan Sembol: y
+Yazılan Sembol:y
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11c*[y]x=000000
+
+--- Adım 34 ---
+Mevcut Durum : q_add_0_C0_find_R
+Okunan Sembol: x
+Yazılan Sembol:x
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11c*y[x]=000000
+
+--- Adım 35 ---
+Mevcut Durum : q_add_0_C0_find_R
+Okunan Sembol: =
+Yazılan Sembol:=
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11c*yx[=]000000
+
+--- Adım 36 ---
+Mevcut Durum : q_add_0_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11c*yx=[0]00000
+
+--- Adım 37 ---
+Mevcut Durum : q_add_0_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11c*yx=0[0]0000
+
+--- Adım 38 ---
+Mevcut Durum : q_add_0_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11c*yx=00[0]000
+
+--- Adım 39 ---
+Mevcut Durum : q_add_0_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11c*yx=000[0]00
+
+--- Adım 40 ---
+Mevcut Durum : q_add_0_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11c*yx=0000[0]0
+
+--- Adım 41 ---
+Mevcut Durum : q_add_0_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 11c*yx=00000[0]
+
+--- Adım 42 ---
+Mevcut Durum : q_add_0_C0_find_R
+Okunan Sembol: _
+Yazılan Sembol:_
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11c*yx=000000[_]
+
+--- Adım 43 ---
+Mevcut Durum : q_add_0_C0_exec
+Okunan Sembol: 0
+Yazılan Sembol:r
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11c*yx=00000[0]_
+
+--- Adım 44 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11c*yx=0000[0]r_
+
+--- Adım 45 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11c*yx=000[0]0r_
+
+--- Adım 46 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11c*yx=00[0]00r_
+
+--- Adım 47 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11c*yx=0[0]000r_
+
+--- Adım 48 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11c*yx=[0]0000r_
+
+--- Adım 49 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: =
+Yazılan Sembol:=
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11c*yx[=]00000r_
+
+--- Adım 50 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: x
+Yazılan Sembol:x
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11c*y[x]=00000r_
+
+--- Adım 51 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: y
+Yazılan Sembol:y
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11c*[y]x=00000r_
+
+--- Adım 52 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: *
+Yazılan Sembol:*
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11c[*]yx=00000r_
+
+--- Adım 53 ---
+Mevcut Durum : q_add_find_M_C0
+Okunan Sembol: c
+Yazılan Sembol:c
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 11[c]*yx=00000r_
+
+--- Adım 54 ---
+Mevcut Durum : q_add_find_M_C0
+Okunan Sembol: 1
+Yazılan Sembol:d
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1[1]c*yx=00000r_
+
+--- Adım 55 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: c
+Yazılan Sembol:c
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1d[c]*yx=00000r_
+
+--- Adım 56 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: *
+Yazılan Sembol:*
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1dc[*]yx=00000r_
+
+--- Adım 57 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: y
+Yazılan Sembol:y
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1dc*[y]x=00000r_
+
+--- Adım 58 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: x
+Yazılan Sembol:x
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1dc*y[x]=00000r_
+
+--- Adım 59 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: =
+Yazılan Sembol:=
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1dc*yx[=]00000r_
+
+--- Adım 60 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1dc*yx=[0]0000r_
+
+--- Adım 61 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1dc*yx=0[0]000r_
+
+--- Adım 62 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1dc*yx=00[0]00r_
+
+--- Adım 63 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1dc*yx=000[0]0r_
+
+--- Adım 64 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1dc*yx=0000[0]r_
+
+--- Adım 65 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: r
+Yazılan Sembol:r
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : 1dc*yx=00000[r]_
+
+--- Adım 66 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: _
+Yazılan Sembol:_
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1dc*yx=00000r[_]
+
+--- Adım 67 ---
+Mevcut Durum : q_add_1_C0_exec
+Okunan Sembol: r
+Yazılan Sembol:r
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1dc*yx=00000[r]_
+
+--- Adım 68 ---
+Mevcut Durum : q_add_1_C0_exec
+Okunan Sembol: 0
+Yazılan Sembol:s
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1dc*yx=0000[0]r_
+
+--- Adım 69 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1dc*yx=000[0]sr_
+
+--- Adım 70 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1dc*yx=00[0]0sr_
+
+--- Adım 71 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1dc*yx=0[0]00sr_
+
+--- Adım 72 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1dc*yx=[0]000sr_
+
+--- Adım 73 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: =
+Yazılan Sembol:=
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1dc*yx[=]0000sr_
+
+--- Adım 74 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: x
+Yazılan Sembol:x
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1dc*y[x]=0000sr_
+
+--- Adım 75 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: y
+Yazılan Sembol:y
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1dc*[y]x=0000sr_
+
+--- Adım 76 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: *
+Yazılan Sembol:*
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1dc[*]yx=0000sr_
+
+--- Adım 77 ---
+Mevcut Durum : q_add_find_M_C0
+Okunan Sembol: c
+Yazılan Sembol:c
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1d[c]*yx=0000sr_
+
+--- Adım 78 ---
+Mevcut Durum : q_add_find_M_C0
+Okunan Sembol: d
+Yazılan Sembol:d
+Kafa Hareketi: Sol (L)
+Bant İçeriği : 1[d]c*yx=0000sr_
+
+--- Adım 79 ---
+Mevcut Durum : q_add_find_M_C0
+Okunan Sembol: 1
+Yazılan Sembol:d
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : [1]dc*yx=0000sr_
+
+--- Adım 80 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: d
+Yazılan Sembol:d
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : d[d]c*yx=0000sr_
+
+--- Adım 81 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: c
+Yazılan Sembol:c
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : dd[c]*yx=0000sr_
+
+--- Adım 82 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: *
+Yazılan Sembol:*
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ddc[*]yx=0000sr_
+
+--- Adım 83 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: y
+Yazılan Sembol:y
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ddc*[y]x=0000sr_
+
+--- Adım 84 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: x
+Yazılan Sembol:x
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ddc*y[x]=0000sr_
+
+--- Adım 85 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: =
+Yazılan Sembol:=
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ddc*yx[=]0000sr_
+
+--- Adım 86 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ddc*yx=[0]000sr_
+
+--- Adım 87 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ddc*yx=0[0]00sr_
+
+--- Adım 88 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ddc*yx=00[0]0sr_
+
+--- Adım 89 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ddc*yx=000[0]sr_
+
+--- Adım 90 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: s
+Yazılan Sembol:s
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ddc*yx=0000[s]r_
+
+--- Adım 91 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: r
+Yazılan Sembol:r
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ddc*yx=0000s[r]_
+
+--- Adım 92 ---
+Mevcut Durum : q_add_1_C0_find_R
+Okunan Sembol: _
+Yazılan Sembol:_
+Kafa Hareketi: Sol (L)
+Bant İçeriği : ddc*yx=0000sr[_]
+
+--- Adım 93 ---
+Mevcut Durum : q_add_1_C0_exec
+Okunan Sembol: r
+Yazılan Sembol:r
+Kafa Hareketi: Sol (L)
+Bant İçeriği : ddc*yx=0000s[r]_
+
+--- Adım 94 ---
+Mevcut Durum : q_add_1_C0_exec
+Okunan Sembol: s
+Yazılan Sembol:s
+Kafa Hareketi: Sol (L)
+Bant İçeriği : ddc*yx=0000[s]r_
+
+--- Adım 95 ---
+Mevcut Durum : q_add_1_C0_exec
+Okunan Sembol: 0
+Yazılan Sembol:s
+Kafa Hareketi: Sol (L)
+Bant İçeriği : ddc*yx=000[0]sr_
+
+--- Adım 96 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : ddc*yx=00[0]ssr_
+
+--- Adım 97 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : ddc*yx=0[0]0ssr_
+
+--- Adım 98 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : ddc*yx=[0]00ssr_
+
+--- Adım 99 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: =
+Yazılan Sembol:=
+Kafa Hareketi: Sol (L)
+Bant İçeriği : ddc*yx[=]000ssr_
+
+--- Adım 100 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: x
+Yazılan Sembol:x
+Kafa Hareketi: Sol (L)
+Bant İçeriği : ddc*y[x]=000ssr_
+
+--- Adım 101 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: y
+Yazılan Sembol:y
+Kafa Hareketi: Sol (L)
+Bant İçeriği : ddc*[y]x=000ssr_
+
+--- Adım 102 ---
+Mevcut Durum : q_add_return_C0
+Okunan Sembol: *
+Yazılan Sembol:*
+Kafa Hareketi: Sol (L)
+Bant İçeriği : ddc[*]yx=000ssr_
+
+--- Adım 103 ---
+Mevcut Durum : q_add_find_M_C0
+Okunan Sembol: c
+Yazılan Sembol:c
+Kafa Hareketi: Sol (L)
+Bant İçeriği : dd[c]*yx=000ssr_
+
+--- Adım 104 ---
+Mevcut Durum : q_add_find_M_C0
+Okunan Sembol: d
+Yazılan Sembol:d
+Kafa Hareketi: Sol (L)
+Bant İçeriği : d[d]c*yx=000ssr_
+
+--- Adım 105 ---
+Mevcut Durum : q_add_find_M_C0
+Okunan Sembol: d
+Yazılan Sembol:d
+Kafa Hareketi: Sol (L)
+Bant İçeriği : [d]dc*yx=000ssr_
+
+--- Adım 106 ---
+Mevcut Durum : q_add_find_M_C0
+Okunan Sembol: _
+Yazılan Sembol:_
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : [_]ddc*yx=000ssr_
+
+--- Adım 107 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: d
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _[d]dc*yx=000ssr_
+
+--- Adım 108 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: d
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _1[d]c*yx=000ssr_
+
+--- Adım 109 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: c
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _11[c]*yx=000ssr_
+
+--- Adım 110 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: *
+Yazılan Sembol:*
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _110[*]yx=000ssr_
+
+--- Adım 111 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: y
+Yazılan Sembol:y
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _110*[y]x=000ssr_
+
+--- Adım 112 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: x
+Yazılan Sembol:x
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _110*y[x]=000ssr_
+
+--- Adım 113 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: =
+Yazılan Sembol:=
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _110*yx[=]000ssr_
+
+--- Adım 114 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _110*yx=[0]00ssr_
+
+--- Adım 115 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _110*yx=0[0]0ssr_
+
+--- Adım 116 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _110*yx=00[0]ssr_
+
+--- Adım 117 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: s
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _110*yx=000[s]sr_
+
+--- Adım 118 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: s
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _110*yx=0001[s]r_
+
+--- Adım 119 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: r
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _110*yx=00011[r]_
+
+--- Adım 120 ---
+Mevcut Durum : q_restore_all
+Okunan Sembol: _
+Yazılan Sembol:_
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _110*yx=000110[_]
+
+--- Adım 121 ---
+Mevcut Durum : q_find_star_for_shift
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _110*yx=00011[0]_
+
+--- Adım 122 ---
+Mevcut Durum : q_find_star_for_shift
+Okunan Sembol: 1
+Yazılan Sembol:1
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _110*yx=0001[1]0_
+
+--- Adım 123 ---
+Mevcut Durum : q_find_star_for_shift
+Okunan Sembol: 1
+Yazılan Sembol:1
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _110*yx=000[1]10_
+
+--- Adım 124 ---
+Mevcut Durum : q_find_star_for_shift
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _110*yx=00[0]110_
+
+--- Adım 125 ---
+Mevcut Durum : q_find_star_for_shift
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _110*yx=0[0]0110_
+
+--- Adım 126 ---
+Mevcut Durum : q_find_star_for_shift
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _110*yx=[0]00110_
+
+--- Adım 127 ---
+Mevcut Durum : q_find_star_for_shift
+Okunan Sembol: =
+Yazılan Sembol:=
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _110*yx[=]000110_
+
+--- Adım 128 ---
+Mevcut Durum : q_find_star_for_shift
+Okunan Sembol: x
+Yazılan Sembol:x
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _110*y[x]=000110_
+
+--- Adım 129 ---
+Mevcut Durum : q_find_star_for_shift
+Okunan Sembol: y
+Yazılan Sembol:y
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _110*[y]x=000110_
+
+--- Adım 130 ---
+Mevcut Durum : q_find_star_for_shift
+Okunan Sembol: *
+Yazılan Sembol:*
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _110[*]yx=000110_
+
+--- Adım 131 ---
+Mevcut Durum : q_shift_align
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _11[0]*yx=000110_
+
+--- Adım 132 ---
+Mevcut Durum : q_shift_init
+Okunan Sembol: *
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _110[*]yx=000110_
+
+--- Adım 133 ---
+Mevcut Durum : q_shift_carry_*
+Okunan Sembol: y
+Yazılan Sembol:*
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _1100[y]x=000110_
+
+--- Adım 134 ---
+Mevcut Durum : q_shift_carry_y
+Okunan Sembol: x
+Yazılan Sembol:y
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _1100*[x]=000110_
+
+--- Adım 135 ---
+Mevcut Durum : q_shift_carry_x
+Okunan Sembol: =
+Yazılan Sembol:x
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _1100*y[=]000110_
+
+--- Adım 136 ---
+Mevcut Durum : q_shift_carry_=
+Okunan Sembol: 0
+Yazılan Sembol:=
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _1100*yx[0]00110_
+
+--- Adım 137 ---
+Mevcut Durum : q_shift_carry_0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _1100*yx=[0]0110_
+
+--- Adım 138 ---
+Mevcut Durum : q_shift_carry_0
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _1100*yx=0[0]110_
+
+--- Adım 139 ---
+Mevcut Durum : q_shift_carry_0
+Okunan Sembol: 1
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _1100*yx=00[1]10_
+
+--- Adım 140 ---
+Mevcut Durum : q_shift_carry_1
+Okunan Sembol: 1
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _1100*yx=000[1]0_
+
+--- Adım 141 ---
+Mevcut Durum : q_shift_carry_1
+Okunan Sembol: 0
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _1100*yx=0001[0]_
+
+--- Adım 142 ---
+Mevcut Durum : q_shift_carry_0
+Okunan Sembol: _
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _1100*yx=00011[_]
+
+--- Adım 143 ---
+Mevcut Durum : q_shift_return
+Okunan Sembol: 1
+Yazılan Sembol:1
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _1100*yx=0001[1]0
+
+--- Adım 144 ---
+Mevcut Durum : q_shift_return
+Okunan Sembol: 1
+Yazılan Sembol:1
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _1100*yx=000[1]10
+
+--- Adım 145 ---
+Mevcut Durum : q_shift_return
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _1100*yx=00[0]110
+
+--- Adım 146 ---
+Mevcut Durum : q_shift_return
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _1100*yx=0[0]0110
+
+--- Adım 147 ---
+Mevcut Durum : q_shift_return
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _1100*yx=[0]00110
+
+--- Adım 148 ---
+Mevcut Durum : q_shift_return
+Okunan Sembol: =
+Yazılan Sembol:=
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _1100*yx[=]000110
+
+--- Adım 149 ---
+Mevcut Durum : q_find_mul_bit
+Okunan Sembol: x
+Yazılan Sembol:x
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _1100*y[x]=000110
+
+--- Adım 150 ---
+Mevcut Durum : q_find_mul_bit
+Okunan Sembol: y
+Yazılan Sembol:y
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _1100*[y]x=000110
+
+--- Adım 151 ---
+Mevcut Durum : q_find_mul_bit
+Okunan Sembol: *
+Yazılan Sembol:*
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _1100[*]yx=000110
+
+--- Adım 152 ---
+Mevcut Durum : q_cleanup_left
+Okunan Sembol: 0
+Yazılan Sembol:_
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _110[0]*yx=000110
+
+--- Adım 153 ---
+Mevcut Durum : q_cleanup_left
+Okunan Sembol: 0
+Yazılan Sembol:_
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _11[0]_*yx=000110
+
+--- Adım 154 ---
+Mevcut Durum : q_cleanup_left
+Okunan Sembol: 1
+Yazılan Sembol:_
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _1[1]__*yx=000110
+
+--- Adım 155 ---
+Mevcut Durum : q_cleanup_left
+Okunan Sembol: 1
+Yazılan Sembol:_
+Kafa Hareketi: Sol (L)
+Bant İçeriği : _[1]___*yx=000110
+
+--- Adım 156 ---
+Mevcut Durum : q_cleanup_left
+Okunan Sembol: _
+Yazılan Sembol:_
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : [_]____*yx=000110
+
+--- Adım 157 ---
+Mevcut Durum : q_cleanup_right
+Okunan Sembol: _
+Yazılan Sembol:_
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _[_]___*yx=000110
+
+--- Adım 158 ---
+Mevcut Durum : q_cleanup_right
+Okunan Sembol: _
+Yazılan Sembol:_
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : __[_]__*yx=000110
+
+--- Adım 159 ---
+Mevcut Durum : q_cleanup_right
+Okunan Sembol: _
+Yazılan Sembol:_
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ___[_]_*yx=000110
+
+--- Adım 160 ---
+Mevcut Durum : q_cleanup_right
+Okunan Sembol: _
+Yazılan Sembol:_
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ____[_]*yx=000110
+
+--- Adım 161 ---
+Mevcut Durum : q_cleanup_right
+Okunan Sembol: *
+Yazılan Sembol:_
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _____[*]yx=000110
+
+--- Adım 162 ---
+Mevcut Durum : q_cleanup_right
+Okunan Sembol: y
+Yazılan Sembol:_
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ______[y]x=000110
+
+--- Adım 163 ---
+Mevcut Durum : q_cleanup_right
+Okunan Sembol: x
+Yazılan Sembol:_
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : _______[x]=000110
+
+--- Adım 164 ---
+Mevcut Durum : q_cleanup_right
+Okunan Sembol: =
+Yazılan Sembol:=
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ________[=]000110
+
+--- Adım 165 ---
+Mevcut Durum : q_finalize_res
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ________=[0]00110
+
+--- Adım 166 ---
+Mevcut Durum : q_finalize_res
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ________=0[0]0110
+
+--- Adım 167 ---
+Mevcut Durum : q_finalize_res
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ________=00[0]110
+
+--- Adım 168 ---
+Mevcut Durum : q_finalize_res
+Okunan Sembol: 1
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ________=000[1]10
+
+--- Adım 169 ---
+Mevcut Durum : q_finalize_res
+Okunan Sembol: 1
+Yazılan Sembol:1
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ________=0001[1]0
+
+--- Adım 170 ---
+Mevcut Durum : q_finalize_res
+Okunan Sembol: 0
+Yazılan Sembol:0
+Kafa Hareketi: Sağ (R)
+Bant İçeriği : ________=00011[0]
+
+--- Adım 171 ---
+Mevcut Durum : q_finalize_res
+Okunan Sembol: _
+Yazılan Sembol:_
+Kafa Hareketi: Sol (L)
+Bant İçeriği : ________=000110[_]
+
